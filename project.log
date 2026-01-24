@@ -242,3 +242,47 @@
 2026-01-23 14:58:14 | INFO | P02 | WROTE file: case_03.txt
 2026-01-23 14:58:14 | INFO | P02 | Waiting 1 seconds...
 2026-01-23 14:58:15 | INFO | P02 | END main()
+2026-01-23 16:00:46 | INFO | P02 | === RUN START ===
+2026-01-23 16:00:46 | INFO | P02 | project=Automation: Creating Files with Repetition Patterns
+2026-01-23 16:00:46 | INFO | P02 | repo_dir=datafun-02-automation
+2026-01-23 16:00:46 | INFO | P02 | python=3.14.2
+2026-01-23 16:00:46 | INFO | P02 | os=Windows 11
+2026-01-23 16:00:46 | INFO | P02 | shell=powershell
+2026-01-23 16:00:46 | INFO | P02 | cwd=.
+2026-01-23 16:00:46 | INFO | P02 | github_actions=False
+2026-01-23 16:00:46 | INFO | P02 | START main()
+2026-01-23 16:00:46 | INFO | P02 | START FUNCTION 1: create_files_from_numeric_range()
+2026-01-23 16:00:46 | INFO | P02 | Starting quarter: 2023
+2026-01-23 16:00:46 | INFO | P02 | Ending quarter: 2026
+2026-01-23 16:00:46 | INFO | P02 | WROTE file: jaystin_year_2023.txt
+2026-01-23 16:00:46 | INFO | P02 | WROTE file: jaystin_year_2024.txt
+2026-01-23 16:00:46 | INFO | P02 | WROTE file: jaystin_year_2025.txt
+2026-01-23 16:00:46 | INFO | P02 | WROTE file: jaystin_year_2026.txt
+2026-01-23 16:00:46 | INFO | P02 | START FUNCTION 2: create_files_from_list()
+2026-01-23 16:00:46 | INFO | P02 | Music Genre list =['jazz', 'hiphop', 'rock', 'classical', 'country']
+2026-01-23 16:00:46 | INFO | P02 | WROTE file: jaystin_jazz.txt
+2026-01-23 16:00:46 | INFO | P02 | WROTE file: jaystin_hiphop.txt
+2026-01-23 16:00:46 | INFO | P02 | WROTE file: jaystin_rock.txt
+2026-01-23 16:00:46 | INFO | P02 | WROTE file: jaystin_classical.txt
+2026-01-23 16:00:46 | INFO | P02 | WROTE file: jaystin_country.txt
+2026-01-23 16:00:46 | INFO | P02 | START FUNCTION 3: create_files_using_list_comprehension()
+2026-01-23 16:00:46 | INFO | P02 | WHY: Use list comprehension to TRANSFORM a list into a new list.
+2026-01-23 16:00:46 | INFO | P02 | WHY: They are super compact list transformations.
+2026-01-23 16:00:46 | INFO | P02 | Read it as <do this logic> FOR each <item> IN <list>.
+2026-01-23 16:00:46 | INFO | P02 | Town list =['Haleiwa', 'Kailua', 'Waikiki', 'Kakaako', 'Waikele']
+2026-01-23 16:00:46 | INFO | P02 | WROTE file: jaystin_Oahu_Haleiwa.txt
+2026-01-23 16:00:46 | INFO | P02 | WROTE file: jaystin_Oahu_Kailua.txt
+2026-01-23 16:00:46 | INFO | P02 | WROTE file: jaystin_Oahu_Waikiki.txt
+2026-01-23 16:00:46 | INFO | P02 | WROTE file: jaystin_Oahu_Kakaako.txt
+2026-01-23 16:00:46 | INFO | P02 | WROTE file: jaystin_Oahu_Waikele.txt
+2026-01-23 16:00:46 | INFO | P02 | START FUNCTION 4: create_files_periodically()
+2026-01-23 16:00:46 | INFO | P02 | WHY: Use while loop for REPETITIVE tasks with a WAIT or DELAY.
+2026-01-23 16:00:46 | INFO | P02 | Waiting seconds between files: 1
+2026-01-23 16:00:46 | INFO | P02 | Number of files to create: 3
+2026-01-23 16:00:46 | INFO | P02 | WROTE file: case_01.txt
+2026-01-23 16:00:46 | INFO | P02 | Waiting 1 seconds...
+2026-01-23 16:00:47 | INFO | P02 | WROTE file: case_02.txt
+2026-01-23 16:00:47 | INFO | P02 | Waiting 1 seconds...
+2026-01-23 16:00:48 | INFO | P02 | WROTE file: case_03.txt
+2026-01-23 16:00:48 | INFO | P02 | Waiting 1 seconds...
+2026-01-23 16:00:49 | INFO | P02 | END main()
