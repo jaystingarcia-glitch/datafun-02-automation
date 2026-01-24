@@ -1,6 +1,6 @@
-"""app_yourname.py - Project script.
+"""app_jaystin.py - Project script.
 
-Author: Your Name or Alias
+Author: Jaystin Garcia
 Date: 2026-01
 
 Practice key Python skills:
@@ -85,7 +85,6 @@ def write_text_file(path: Path, content: str) -> None:
 
 
 def create_files_from_numeric_range() -> None:
-    # TODO: Create a file for each year in the range 2023 to 2026 inclusive.
     # TODO: Change the docstring, variable names, code, and log messages accordingly.
     # TODO: Change the filename format to start with your name or alias.
     # TODO: Customize the content of each created file.
@@ -99,24 +98,24 @@ def create_files_from_numeric_range() -> None:
     LOG.info("START FUNCTION 1: create_files_from_numeric_range()")
 
     # Define a variable for the start
-    start_quarter: int = 1
+    start_year: int = 2023
     # Define a variable for the end
-    end_quarter: int = 4
+    end_year: int = 2026
 
     # LOG the starting name and value
-    LOG.info(f"Starting quarter: {start_quarter}")
+    LOG.info(f"Starting quarter: {start_year}")
 
     # LOG the ending name and value
-    LOG.info(f"Ending quarter: {end_quarter}")
+    LOG.info(f"Ending quarter: {end_year}")
 
     # For each number in the range (add one to the end to be INCLUSIVE)
-    for quarter_number in range(start_quarter, end_quarter + 1):
+    for year in range(start_year, end_year + 1):
         # Define a filename that starts with my name and uses the quarter number
-        filename: str = f"case_quarter_{quarter_number}.txt"
+        filename: str = f"jaystin_year_{year}.txt"
         # Define the path for my new file
         path: Path = ROOT_DIR / filename
         # Define some content to put in the new file
-        content: str = f"Here is my report for quarter number: {quarter_number}\n"
+        content: str = f"Here is my report for year: {year}\n"
         # Call the provided helper function to write the file and log it
         write_text_file(path, content)
 
