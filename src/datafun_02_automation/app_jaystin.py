@@ -36,6 +36,7 @@ TODO: Update the associated `uv run python` command in the README.md file.
 
 import logging
 from pathlib import Path
+import random
 import time
 from typing import Final
 
@@ -190,9 +191,6 @@ def create_files_using_list_comprehension() -> None:
 
 
 def create_files_periodically() -> None:
-    # TODO: Create at least 5 files and less than 25 files with a delay between each creation.
-    # TODO: Change the filename format to start with your name or alias.
-    # TODO: Customize the content of each created file.
     """Create a small number of files with a delay between each creation.
 
     Arguments: None
@@ -205,7 +203,18 @@ def create_files_periodically() -> None:
     # Define wait_seconds: Seconds to wait between file writes.
     wait_seconds: int = 1
     # Define count: How many files to create.
-    count: int = 3
+    count: int = 6
+    # Random gaming messages to include in each file
+    messages = [
+        "Loot acquired",
+        "Quest updated",
+        "Be wary of mimicry",
+        "New area discovered",
+        "Fast travel unlocked",
+        "Gotta catchem all",
+        "Ace!",
+        "Took an arrow to the knee",
+    ]
 
     # Log the wait_seconds
     LOG.info(f"Waiting seconds between files: {wait_seconds}")
@@ -219,11 +228,12 @@ def create_files_periodically() -> None:
     while i <= count:
         # Define a filename that starts with my name and uses the counter
         # Use 02d formatting for leading zeros and two digits
-        filename: str = f"case_{i:02d}.txt"
+        message = random.choice(messages)
+        filename: str = f"jaystin_{i:02d}.txt"
         # Define the path for my new file
         path: Path = ROOT_DIR / filename
         # Define some content to put in the new file
-        content: str = f"If we accidentally make an infinite loop, this will go forever... We're on file count:  {i}\n"
+        content: str = f"Jaystin's file count:  {i}\n" f"Game Message: {message}\n"
         # Call the provided helper function to write the file and log it
         write_text_file(path, content)
 
