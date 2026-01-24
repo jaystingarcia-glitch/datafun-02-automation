@@ -15,20 +15,6 @@ Practice key Python skills:
   - list comprehension
   - while loop
 - standard Python entry point pattern (if __name__ == "__main__":)
-
-OBS:
-  This is your file to practice and customize.
-  Find the TODO comments, and as you complete each task, remove the TODO note.
-  TODO: Make all your files start with your name or alias in the filename
-
-TODO: Change the Author line of the docstring above to your name or alias.
-
-TODO: RENAME this file from app_yourname.py to something
-      that includes your name or alias, e.g., app_stellar_analytics.py.
-
-TODO: Update the opening line of the docstring above to match the new file name.
-
-TODO: Update the associated `uv run python` command in the README.md file.
 """
 
 
