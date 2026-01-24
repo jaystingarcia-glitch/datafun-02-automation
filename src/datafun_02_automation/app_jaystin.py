@@ -212,9 +212,10 @@ def create_files_periodically() -> None:
 
     # While the counter is less than or equal to the count
     while i <= count:
+        # BONUS Pick a random message from messages list
+        message = random.choice(messages)
         # Define a filename that starts with my name and uses the counter
         # Use 02d formatting for leading zeros and two digits
-        message = random.choice(messages)
         filename: str = f"jaystin_{i:02d}.txt"
         # Define the path for my new file
         path: Path = ROOT_DIR / filename
